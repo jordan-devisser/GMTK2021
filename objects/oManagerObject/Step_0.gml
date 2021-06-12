@@ -11,5 +11,6 @@ if (keyboard_check_released(vk_space)) {
 		
 		with (thisFollower) {
 			myIndex = other.arrayLength;
+			sprite_index = spritesArray[floor(random(array_length(spritesArray)))];
 		}
 }

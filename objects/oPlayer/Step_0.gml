@@ -4,10 +4,10 @@ inputUp = keyboard_check(ord("W"));
 inputDown = keyboard_check(ord("S"));
 
 // if key is pressed and there is no collision at desired destination, move player
-if (inputLeft && !place_meeting(x-playerSpeed,y,oBoundary)) x -= playerSpeed;
-if (inputRight && !place_meeting(x+playerSpeed,y,oBoundary)) x += playerSpeed;
-if (inputUp && !place_meeting(x,y-playerSpeed,oBoundary)) y -= playerSpeed;
-if (inputDown && !place_meeting(x,y+playerSpeed,oBoundary)) y += playerSpeed;
+if (inputLeft && !place_meeting(x-speed,y,oBoundary)) x -= speed;
+if (inputRight && !place_meeting(x+speed,y,oBoundary)) x += speed;
+if (inputUp && !place_meeting(x,y-speed,oBoundary)) y -= speed;
+if (inputDown && !place_meeting(x,y+speed,oBoundary)) y += speed;
 
 // continue to coast in player's last direction, or bounce opposite direction in
 // the case of a collision with oBoundary (parent object of oFurniture)

@@ -1,7 +1,7 @@
 {
   "spriteId": {
-    "name": "Sprite5",
-    "path": "sprites/Sprite5/Sprite5.yy",
+    "name": "sFollowLegs",
+    "path": "sprites/sFollowLegs/sFollowLegs.yy",
   },
   "solid": false,
   "visible": true,
