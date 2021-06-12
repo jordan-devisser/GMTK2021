@@ -1,7 +1,7 @@
 lastPosX = x;
 lastPosY = y;
 
-speed = 2;
+speed = 30;
 
 collideThreshold = 60;
 

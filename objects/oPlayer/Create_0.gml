@@ -11,4 +11,4 @@ lastPosY = y;
 // applies a score penalty
 collideThreshold = 60;
 
-speed = 2;
+speed = 30;

@@ -1,24 +1,28 @@
 arrayLength = array_length(global.FOLLOWERS);
 
 if (keyboard_check_released(vk_space)) {
-		thisLeader = global.FOLLOWERS[arrayLength - 1];
+	thisLeader = global.FOLLOWERS[arrayLength - 1];
 	leaderX = thisLeader.x;
 	leaderY = thisLeader.y;
 	
+	// if leader going right
 	if (thisLeader.direction == 0) {
 		newX = 	leaderX - thisLeader.speed;
 		newY = leaderY;
 	}
+	// if leader going left
 	if (thisLeader.direction == 180) {
 		newX = leaderX + thisLeader.speed;
 		newY = leaderY;
 	}
+	// if leader going up
 	if (thisLeader.direction == 90) {
-		newY = leaderY - thisLeader.speed;
+		newY = leaderY + thisLeader.speed;
 		newX = leaderX;
 	}
+	// if leader going down
 	if (thisLeader.direction == 270) {
-		newY = leaderY + thisLeader.speed;
+		newY = leaderY - thisLeader.speed;
 		newX = leaderX;
 	}
 
@@ -28,10 +32,10 @@ if (keyboard_check_released(vk_space)) {
 										"Instances",
 										oFollower
 										);
-		global.FOLLOWERS[arrayLength] = thisFollower;
+	global.FOLLOWERS[arrayLength] = thisFollower;
 		
-		with (thisFollower) {
-			myIndex = other.arrayLength;
-			sprite_index = spritesArray[floor(random(array_length(spritesArray)))];
-		}
+	with (thisFollower) {
+		myIndex = other.arrayLength;
+		sprite_index = spritesArray[floor(random(array_length(spritesArray)))];
+	}
 }
