@@ -1,7 +1,7 @@
 {
   "spriteId": {
-    "name": "sPlayer",
-    "path": "sprites/sPlayer/sPlayer.yy",
+    "name": "sFollowLegs",
+    "path": "sprites/sFollowLegs/sFollowLegs.yy",
   },
   "solid": false,
   "visible": true,
