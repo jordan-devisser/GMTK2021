@@ -1,12 +1,33 @@
 arrayLength = array_length(global.FOLLOWERS);
 
 if (keyboard_check_released(vk_space)) {
-		thisFollower = instance_create_layer(
-											global.FOLLOWERS[arrayLength-1].x+30,
-											global.FOLLOWERS[arrayLength-1].y+30,
-											"Instances",
-											oFollower
-											);
+		thisLeader = global.FOLLOWERS[arrayLength - 1];
+	leaderX = thisLeader.x;
+	leaderY = thisLeader.y;
+	
+	if (thisLeader.direction == 0) {
+		newX = 	leaderX - thisLeader.speed;
+		newY = leaderY;
+	}
+	if (thisLeader.direction == 180) {
+		newX = leaderX + thisLeader.speed;
+		newY = leaderY;
+	}
+	if (thisLeader.direction == 90) {
+		newY = leaderY - thisLeader.speed;
+		newX = leaderX;
+	}
+	if (thisLeader.direction == 270) {
+		newY = leaderY + thisLeader.speed;
+		newX = leaderX;
+	}
+
+	thisFollower = instance_create_layer(
+										newX,
+										newY,
+										"Instances",
+										oFollower
+										);
 		global.FOLLOWERS[arrayLength] = thisFollower;
 		
 		with (thisFollower) {

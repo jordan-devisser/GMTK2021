@@ -1,7 +1,7 @@
-speed = 1.9;
-
 lastPosX = x;
 lastPosY = y;
+
+speed = 2;
 
 collideThreshold = 60;
 
@@ -18,4 +18,3 @@ spritesArray = [sFollowAinsley,
 // on instantiation, oFollower objects are given an
 // instance variable 'myIndex' which stores the index
 // they occupy in the conga line array.
-

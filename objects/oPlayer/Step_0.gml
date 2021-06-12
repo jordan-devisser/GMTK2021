@@ -9,38 +9,40 @@ if (inputRight && !place_meeting(x+speed,y,oBoundary)) x += speed;
 if (inputUp && !place_meeting(x,y-speed,oBoundary)) y -= speed;
 if (inputDown && !place_meeting(x,y+speed,oBoundary)) y += speed;
 
+show_debug_message("PLAYER SPEED: " + string(speed));
+
 // continue to coast in player's last direction, or bounce opposite direction in
 // the case of a collision with oBoundary (parent object of oFurniture)
-if (lastPosX > x && !place_meeting(x-playerSpeed,y,oBoundary)) {
+if (lastPosX > x && !place_meeting(x-speed,y,oBoundary)) {
 	direction = 180;
-} else if (place_meeting(x-playerSpeed,y,oBoundary)) {
+} else if (place_meeting(x-speed,y,oBoundary)) {
 	direction = 0;
 }
 
-if (lastPosX < x && !place_meeting(x+playerSpeed,y,oBoundary)) {
+if (lastPosX < x && !place_meeting(x+speed,y,oBoundary)) {
 	direction = 0;
-} else if (place_meeting(x+playerSpeed,y,oBoundary)) {
+} else if (place_meeting(x+speed,y,oBoundary)) {
 	direction = 180;	
 }
 
-if (lastPosY > y && !place_meeting(x,y-playerSpeed,oBoundary)) {
+if (lastPosY > y && !place_meeting(x,y-speed,oBoundary)) {
 	direction = 90;
-} else if (place_meeting(x,y-playerSpeed,oBoundary)) {
+} else if (place_meeting(x,y-speed,oBoundary)) {
 	direction = 270;
 }
 
-if (lastPosY < y && !place_meeting(x,y+playerSpeed,oBoundary)) {
+if (lastPosY < y && !place_meeting(x,y+speed,oBoundary)) {
 	direction = 270;
-} else if (place_meeting(x,y+playerSpeed,oBoundary)) {
+} else if (place_meeting(x,y+speed,oBoundary)) {
 	direction = 90;
 }
 
 // check for collision with furniture, deduct points if one-second timer
 // is complete
-if ((place_meeting(x+playerSpeed,y,oFurniture)) ||
-	(place_meeting(x-playerSpeed,y,oFurniture)) ||
-	(place_meeting(x,y+playerSpeed,oFurniture)) ||
-	(place_meeting(x,y-playerSpeed,oFurniture))) && 
+if ((place_meeting(x+speed,y,oFurniture)) ||
+	(place_meeting(x-speed,y,oFurniture)) ||
+	(place_meeting(x,y+speed,oFurniture)) ||
+	(place_meeting(x,y-speed,oFurniture))) && 
 	( collideThreshold >= 60 ) {
 		global.POINTS -= 100;
 		collideThreshold = 0;
