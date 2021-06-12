@@ -1,0 +1,2 @@
+lastPosX = x;
+lastPosY = y;
