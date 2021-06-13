@@ -1,9 +1,14 @@
 clickTimer--;
 
+if (track) {
+	x = doorID.x + offsetX;
+	y = dooriD.y + offsetY;
+}
+
 if ((place_meeting(x,y,oPlayer) || place_meeting(x,y,oFollower))
 	&& clickTimer <= 0) {
 		
-	clickTimer = 120;
+	clickTimer = 15;
 	
 	with(doorID) {
 		

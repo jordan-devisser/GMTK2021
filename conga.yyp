@@ -15,6 +15,7 @@
     {"id":{"name":"sTable2","path":"sprites/sTable2/sTable2.yy",},"order":1,},
     {"id":{"name":"oTable8","path":"objects/oTable8/oTable8.yy",},"order":7,},
     {"id":{"name":"sTable7","path":"sprites/sTable7/sTable7.yy",},"order":6,},
+    {"id":{"name":"Room14","path":"rooms/Room14/Room14.yy",},"order":3,},
     {"id":{"name":"oTable1","path":"objects/oTable1/oTable1.yy",},"order":0,},
     {"id":{"name":"oFollowerIdle","path":"objects/oFollowerIdle/oFollowerIdle.yy",},"order":7,},
     {"id":{"name":"sRugYellow","path":"sprites/sRugYellow/sRugYellow.yy",},"order":15,},
@@ -87,8 +88,9 @@
     "children": [],
   },
   "RoomOrderNodes": [
-    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
+    {"roomId":{"name":"Room14","path":"rooms/Room14/Room14.yy",},},
     {"roomId":{"name":"Room13","path":"rooms/Room13/Room13.yy",},},
+    {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
     {"roomId":{"name":"Room12","path":"rooms/Room12/Room12.yy",},},
   ],
   "Folders": [
