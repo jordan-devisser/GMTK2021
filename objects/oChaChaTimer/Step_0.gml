@@ -42,7 +42,13 @@ if (countdown <= 0) {
 	
 	if (chaChaScore == 6) {
 		show_debug_message("SUCCESSFUL CHA CHA!");
-		oPlayer.sprite_index = oPlayer.spriteKickL;  // UNIVERSALISE THIS
+		//oPlayer.sprite_index = oPlayer.spriteKickL;  // UNIVERSALISE THIS
+		
+		for (i = 0; i < array_length(global.FOLLOWERS); i++) {
+			thisPerson = global.FOLLOWERS[i];
+			thisPerson.sprite_index = thisPerson.spriteKickL;
+		}
+		
 		trigger.sprite_index = trigger.spriteSuccess;
 	} else {
 		show_debug_message("UNSUCCESSFUL CHA CHA...");
