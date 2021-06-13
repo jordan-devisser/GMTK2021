@@ -1,7 +1,7 @@
 {
   "spriteId": {
-    "name": "sDoor",
-    "path": "sprites/sDoor/sDoor.yy",
+    "name": "sDoorHoriz",
+    "path": "sprites/sDoorHoriz/sDoorHoriz.yy",
   },
   "solid": false,
   "visible": true,
