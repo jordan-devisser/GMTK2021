@@ -65,3 +65,12 @@ if ((place_meeting(x+speed,y,oFurniture)) ||
 }
 
 collideThreshold++;
+
+if (sprite_index != spriteNormal) {
+	spriteTimer--;
+	
+	if (spriteTimer <= 0) {
+		sprite_index = spriteNormal;
+		spriteTimer = kickAnimationTime;
+	}
+}

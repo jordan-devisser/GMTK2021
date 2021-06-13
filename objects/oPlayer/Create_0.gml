@@ -13,3 +13,10 @@ newDirection = 270;
 
 myQueueXY = ds_queue_create();
 myQueueDir = ds_queue_create();
+
+spriteNormal = sprite_index;
+spriteKickL = getKickSprite("L", spriteNormal);
+spriteKickR = getKickSprite("R", spriteNormal);
+
+spriteTimer = 40;
+kickAnimationTime = 40;
