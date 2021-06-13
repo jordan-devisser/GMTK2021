@@ -6,6 +6,7 @@
     {"id":{"name":"sFollowBoots","path":"sprites/sFollowBoots/sFollowBoots.yy",},"order":1,},
     {"id":{"name":"sTable8","path":"sprites/sTable8/sTable8.yy",},"order":7,},
     {"id":{"name":"sPlate","path":"sprites/sPlate/sPlate.yy",},"order":5,},
+    {"id":{"name":"Room12","path":"rooms/Room12/Room12.yy",},"order":1,},
     {"id":{"name":"fFont","path":"fonts/fFont/fFont.yy",},"order":0,},
     {"id":{"name":"sDoor","path":"sprites/sDoor/sDoor.yy",},"order":6,},
     {"id":{"name":"sVase3","path":"sprites/sVase3/sVase3.yy",},"order":8,},
@@ -16,6 +17,7 @@
     {"id":{"name":"oTable1","path":"objects/oTable1/oTable1.yy",},"order":0,},
     {"id":{"name":"oFollowerIdle","path":"objects/oFollowerIdle/oFollowerIdle.yy",},"order":7,},
     {"id":{"name":"sRugYellow","path":"sprites/sRugYellow/sRugYellow.yy",},"order":15,},
+    {"id":{"name":"Room13","path":"rooms/Room13/Room13.yy",},"order":2,},
     {"id":{"name":"sLamp1","path":"sprites/sLamp1/sLamp1.yy",},"order":9,},
     {"id":{"name":"sBook3","path":"sprites/sBook3/sBook3.yy",},"order":13,},
     {"id":{"name":"oTable7","path":"objects/oTable7/oTable7.yy",},"order":6,},
@@ -83,6 +85,8 @@
     "children": [],
   },
   "RoomOrderNodes": [
+    {"roomId":{"name":"Room13","path":"rooms/Room13/Room13.yy",},},
+    {"roomId":{"name":"Room12","path":"rooms/Room12/Room12.yy",},},
     {"roomId":{"name":"Room1","path":"rooms/Room1/Room1.yy",},},
   ],
   "Folders": [
