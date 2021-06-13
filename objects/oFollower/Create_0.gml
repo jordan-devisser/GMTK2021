@@ -1,6 +1,3 @@
-lastPosX = x;
-lastPosY = y;
-
 speed = 30;
 
 show_debug_message("FOLLOWER.X: " + string(x));
@@ -17,6 +14,5 @@ spritesArray = [sFollowAinsley,
 				sFollowNose,
 				sFollowHat];
 
-// on instantiation, oFollower objects are given an
-// instance variable 'myIndex' which stores the index
-// they occupy in the conga line array.
+myQueueXY = ds_queue_create();
+myQueueDir = ds_queue_create();

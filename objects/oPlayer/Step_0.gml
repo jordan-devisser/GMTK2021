@@ -4,12 +4,28 @@ inputUp = keyboard_check(ord("W"));
 inputDown = keyboard_check(ord("S"));
 
 // if key is pressed and there is no collision at desired destination, move player
-if (inputLeft && !place_meeting(x-speed,y,oBoundary)) direction = 180;
-if (inputRight && !place_meeting(x+speed,y,oBoundary)) direction = 0;
-if (inputUp && !place_meeting(x,y-speed,oBoundary)) direction = 90;
-if (inputDown && !place_meeting(x,y+speed,oBoundary)) direction = 270;
+if (inputLeft && !place_meeting(x-speed,y,oBoundary)) {
+	newDirection = 180;
+}
+else if (inputRight && !place_meeting(x+speed,y,oBoundary)) {
+	newDirection = 0;
+}
+else if (inputUp && !place_meeting(x,y-speed,oBoundary)) {
+	newDirection = 90;
+}
+else if (inputDown && !place_meeting(x,y+speed,oBoundary)) {
+	newDirection = 270;
+}
 
-show_debug_message("PLAYER.X: " + string(x));
+if (newDirection != direction) {
+	if (array_length(global.FOLLOWERS) > 1) {
+		ds_queue_enqueue(myQueueXY, [x, y]);
+		ds_queue_enqueue(myQueueDir, direction);
+		show_debug_message("waypoint x and y set by player: " + string(x) + " " + string(y));
+	}
+	
+	direction = newDirection;
+}
 
 // continue to coast in player's last direction, or bounce opposite direction in
 // the case of a collision with oBoundary (parent object of oFurniture)
@@ -49,4 +65,3 @@ if ((place_meeting(x+speed,y,oFurniture)) ||
 }
 
 collideThreshold++;
-

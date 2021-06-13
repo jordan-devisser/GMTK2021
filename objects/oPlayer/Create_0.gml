@@ -1,6 +1,3 @@
-// coasting speed when no inputs from player
-
-
 // initialising las position variables, for use in
 // bouncing player off collidable objects in opposite
 // direction of approach
@@ -12,3 +9,7 @@ lastPosY = y;
 collideThreshold = 60;
 
 speed = 30;
+newDirection = 270;
+
+myQueueXY = ds_queue_create();
+myQueueDir = ds_queue_create();

@@ -7,30 +7,26 @@ if (keyboard_check_released(vk_space)) {
 	leaderX = thisLeader.x;
 	leaderY = thisLeader.y;
 	
-	show_debug_message("THISLEADER.X: " + string(thisLeader.x));
-	
 	// if leader going right
 	if (thisLeader.direction == 0) {
-		newX = 	leaderX - thisLeader.speed;
+		newX = 	leaderX - spawnDistance;
 		newY = leaderY;
 	}
 	// if leader going left
 	if (thisLeader.direction == 180) {
-		newX = leaderX + thisLeader.speed;
+		newX = leaderX + spawnDistance;
 		newY = leaderY;
 	}
 	// if leader going up
 	if (thisLeader.direction == 90) {
-		newY = leaderY + thisLeader.speed;
+		newY = leaderY + spawnDistance;
 		newX = leaderX;
 	}
 	// if leader going down
 	if (thisLeader.direction == 270) {
-		newY = leaderY - thisLeader.speed;
+		newY = leaderY - spawnDistance;
 		newX = leaderX;
 	}
-
-	show_debug_message("NEW.X: " + string(newX));
 
 	thisFollower = instance_create_layer(
 										newX,
@@ -43,5 +39,6 @@ if (keyboard_check_released(vk_space)) {
 	with (thisFollower) {
 		myIndex = other.arrayLength;
 		sprite_index = spritesArray[floor(random(array_length(spritesArray)))];
+		direction = global.FOLLOWERS[myIndex - 1].lastDirection;
 	}
 }
