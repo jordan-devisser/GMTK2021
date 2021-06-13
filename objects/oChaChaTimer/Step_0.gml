@@ -1,0 +1,54 @@
+countdown--;
+
+trigger.sprite_index = trigger.spriteFlash;
+
+left = keyboard_check_pressed(vk_left);
+right = keyboard_check_pressed(vk_right);
+up = keyboard_check_pressed(vk_up);
+down = keyboard_check_pressed(vk_down);
+
+if (inputsMade < 6 &&
+	(left ||
+	right ||
+	up ||
+	down)
+	) {
+		inputsMade++;
+		
+		thisInput = -1;
+		
+		if (left) {
+			thisInput = "left";		
+		} else if (right) {
+			thisInput = "right";	
+		} else if (up) {
+			thisInput = "up";
+		} else if (down) {
+			thisInput = "down";	
+		}
+		
+		show_debug_message("Step made: " + thisInput);
+		inputsArray[inputsMade - 1] = thisInput;
+		
+}
+	
+if (countdown <= 0) {
+		
+	for (i = 0; i < 6; i++) {
+		if (chaChaArray[i] == inputsArray[i]) {
+			chaChaScore++;	
+		}
+	}
+	
+	if (chaChaScore == 6) {
+		show_debug_message("SUCCESSFUL CHA CHA!");
+		oPlayer.sprite_index = oPlayer.spriteKickL;  // UNIVERSALISE THIS
+		trigger.sprite_index = trigger.spriteSuccess;
+	} else {
+		show_debug_message("UNSUCCESSFUL CHA CHA...");
+		trigger.sprite_index = trigger.spriteNormal;
+	}
+		
+	instance_destroy();
+		
+}

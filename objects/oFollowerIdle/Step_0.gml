@@ -36,7 +36,12 @@ if (place_meeting(x,y,oPlayer) || place_meeting(x,y,oFollower)) {
 	global.FOLLOWERS[arrayLength] = thisFollower;	
 	with (thisFollower) {
 		myIndex = other.arrayLength;
-		sprite_index = other.sprite_index;
+
+		spriteNormal = other.sprite_index;
+		sprite_index = spriteNormal;
+		spriteKickL = getKickSprite("L", spriteNormal);
+		spriteKickR = getKickSprite("R", spriteNormal);
+
 		direction = global.FOLLOWERS[myIndex - 1].lastDirection;
 	}
 	

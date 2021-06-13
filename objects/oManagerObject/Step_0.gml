@@ -38,7 +38,13 @@ if (keyboard_check_released(vk_space)) {
 		
 	with (thisFollower) {
 		myIndex = other.arrayLength;
-		sprite_index = spritesArray[floor(random(array_length(spritesArray)))];
+		spriteNormal = spritesArray[floor(random(array_length(spritesArray)))];
+		spriteKickL = getKickSprite("L", spriteNormal);
+		spriteKickR = getKickSprite("R", spriteNormal);
+		sprite_index = spriteNormal;
+		
 		direction = global.FOLLOWERS[myIndex - 1].lastDirection;
+		
+		
 	}
 }

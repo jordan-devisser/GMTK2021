@@ -9,3 +9,13 @@ global.ROOM1_DOOR1_TRIGGERABLE = true;
 spawnDistance = 90;
 
 global.MANAGER = id;
+
+global.SPRITES_ARRAY = [sFollowAinsley, 
+				sFollowBoots, 
+				sFollowLegs, 
+				sFollowOld, 
+				sFollowPants, 
+				sFollowHoops, 
+				sFollowCheeks,
+				sFollowNose,
+				sFollowHat];
