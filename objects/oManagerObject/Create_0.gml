@@ -1,3 +1,5 @@
+
+
 global.FOLLOWERS = [];
 global.FOLLOWERS[0] = oPlayer;
 
@@ -21,3 +23,5 @@ global.SPRITES_ARRAY = [sFollowAinsley,
 				sFollowHat];
 				
 global.KICK_DIR = 0;
+
+songsArray = [song1, song2, song3];

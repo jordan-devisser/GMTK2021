@@ -1,1 +1,1 @@
-//audio_play_sound(soundLevelMusic, 10, true);
+audio_play_sound(songsArray[floor(random(array_length(songsArray)))], 10, true);

@@ -10,14 +10,14 @@
     "name": "audiogroup_default",
     "path": "audiogroups/audiogroup_default",
   },
-  "soundFile": "soundLevelMusic.mp3",
-  "duration": 73.181,
+  "soundFile": "song2.mp3",
+  "duration": 26.237,
   "parent": {
     "name": "Sounds",
     "path": "folders/Sounds.yy",
   },
   "resourceVersion": "1.0",
-  "name": "soundLevelMusic",
+  "name": "song2",
   "tags": [],
   "resourceType": "GMSound",
 }
