@@ -1,6 +1,4 @@
-speed = 30;
-
-show_debug_message("FOLLOWER.X: " + string(x));
+speed = 5;
 
 collideThreshold = 60;
 

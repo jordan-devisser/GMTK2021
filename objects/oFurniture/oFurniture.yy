@@ -1,7 +1,7 @@
 {
   "spriteId": {
-    "name": "sFurniture",
-    "path": "sprites/sFurniture/sFurniture.yy",
+    "name": "sBoundary",
+    "path": "sprites/sBoundary/sBoundary.yy",
   },
   "solid": false,
   "visible": true,

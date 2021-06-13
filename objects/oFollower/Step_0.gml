@@ -18,11 +18,7 @@ if (waypoint != undefined) {
 	waypointX = waypoint[0];
 	waypointY = waypoint[1];
 
-	show_debug_message("follower X: " + string(x) + " follower Y: " + string(y));
-	show_debug_message("waypoint this ^ time: " + string(waypoint));
 	if (waypointX == x && waypointY == y) {
-	
-		show_debug_message("hit waypoints!");
 	
 		nextWaypoint = ds_queue_dequeue(myLeader.myQueueXY)
 		direction = ds_queue_dequeue(myLeader.myQueueDir);

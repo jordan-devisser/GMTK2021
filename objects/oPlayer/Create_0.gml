@@ -8,7 +8,7 @@ lastPosY = y;
 // applies a score penalty
 collideThreshold = 60;
 
-speed = 30;
+speed = 5;
 newDirection = 270;
 
 myQueueXY = ds_queue_create();
