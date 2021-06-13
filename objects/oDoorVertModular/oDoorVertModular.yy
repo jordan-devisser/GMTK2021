@@ -1,7 +1,7 @@
 {
   "spriteId": {
-    "name": "sDoor",
-    "path": "sprites/sDoor/sDoor.yy",
+    "name": "sBookshelfSideDouble",
+    "path": "sprites/sBookshelfSideDouble/sBookshelfSideDouble.yy",
   },
   "solid": false,
   "visible": true,

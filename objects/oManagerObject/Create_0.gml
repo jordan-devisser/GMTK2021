@@ -19,3 +19,5 @@ global.SPRITES_ARRAY = [sFollowAinsley,
 				sFollowCheeks,
 				sFollowNose,
 				sFollowHat];
+				
+global.KICK_DIR = 0;

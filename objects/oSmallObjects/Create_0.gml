@@ -11,7 +11,18 @@ spritesArray = [
 	sVase2,
 	sVase3,
 	sVase4,
-	sVase5
+	sVase5,
+	
+	sArtwork,
+	sBust,
+	sChina,
+	sGramophone,
+	sLamp2,
+	sLamp3,
+	sPlant1,
+	sPainting,
+	sPerfume,
+	sTapeDeck
 ];
 
 sprite_index = spritesArray[floor(random(array_length(spritesArray)))];

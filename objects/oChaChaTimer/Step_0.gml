@@ -46,7 +46,14 @@ if (countdown <= 0) {
 		
 		for (i = 0; i < array_length(global.FOLLOWERS); i++) {
 			thisPerson = global.FOLLOWERS[i];
-			thisPerson.sprite_index = thisPerson.spriteKickL;
+			
+			if (global.KICK_DIR == 0) {
+				thisPerson.sprite_index = thisPerson.spriteKickL;
+				global.KICK_DIR = 1;
+			} else if (global.KICK_DIR == 1) {
+				thisPerson.sprite_index = thisPerson.spriteKickL;
+				global.KICK_DIR = 0;
+			}
 		}
 		
 		trigger.sprite_index = trigger.spriteSuccess;
