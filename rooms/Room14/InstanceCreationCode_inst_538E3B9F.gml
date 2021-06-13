@@ -1,2 +1,2 @@
 closedPos = 960
-openPos = 832
+openPos = 736
