@@ -1,8 +1,8 @@
 clickTimer--;
 
 if (track) {
-	x = doorID.x + offsetX;
-	y = dooriD.y + offsetY;
+	x = trackID.x + offsetX;
+	y = trackID.y + offsetY;
 }
 
 if ((place_meeting(x,y,oPlayer) || place_meeting(x,y,oFollower))

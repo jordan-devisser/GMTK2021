@@ -2,6 +2,7 @@ doorID = -1;
 clickTimer = 0;
 
 track = false;
+trackID = -1;
 offsetX = 0;
 offsetY = 0;
 
