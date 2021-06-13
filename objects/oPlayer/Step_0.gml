@@ -9,7 +9,7 @@ if (inputRight && !place_meeting(x+speed,y,oBoundary)) direction = 0;
 if (inputUp && !place_meeting(x,y-speed,oBoundary)) direction = 90;
 if (inputDown && !place_meeting(x,y+speed,oBoundary)) direction = 270;
 
-show_debug_message("PLAYER DIRECTION: " + string(direction));
+show_debug_message("PLAYER.X: " + string(x));
 
 // continue to coast in player's last direction, or bounce opposite direction in
 // the case of a collision with oBoundary (parent object of oFurniture)

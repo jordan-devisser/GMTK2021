@@ -1,9 +1,13 @@
+if (keyboard_check(ord("R"))) game_restart();
+
 arrayLength = array_length(global.FOLLOWERS);
 
 if (keyboard_check_released(vk_space)) {
 	thisLeader = global.FOLLOWERS[arrayLength - 1];
 	leaderX = thisLeader.x;
 	leaderY = thisLeader.y;
+	
+	show_debug_message("THISLEADER.X: " + string(thisLeader.x));
 	
 	// if leader going right
 	if (thisLeader.direction == 0) {
@@ -25,6 +29,8 @@ if (keyboard_check_released(vk_space)) {
 		newY = leaderY - thisLeader.speed;
 		newX = leaderX;
 	}
+
+	show_debug_message("NEW.X: " + string(newX));
 
 	thisFollower = instance_create_layer(
 										newX,

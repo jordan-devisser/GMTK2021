@@ -3,6 +3,8 @@ lastPosY = y;
 
 speed = 30;
 
+show_debug_message("FOLLOWER.X: " + string(x));
+
 collideThreshold = 60;
 
 spritesArray = [sFollowAinsley, 
