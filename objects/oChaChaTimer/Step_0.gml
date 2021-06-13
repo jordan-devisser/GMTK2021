@@ -15,6 +15,17 @@ if (inputsMade < 6 &&
 	) {
 		inputsMade++;
 		
+		if (inputsMade < 5) {
+			thisCha = instance_create_layer(oPlayer.x+50,oPlayer.y-50,"Instances",oChaLetters);	
+			with (thisCha) sprite_index = sChaLittle;
+		} else if (inputsMade == 5) {
+			thisCha = instance_create_layer(oPlayer.x+50,oPlayer.y-50,"Instances",oChaLetters);	
+			with (thisCha) sprite_index = sChaLarge;	
+		} else {
+			thisCha = instance_create_layer(oPlayer.x+50,oPlayer.y-50,"Instances",oChaLetters);	
+			with (thisCha) sprite_index = sChaLargeExcl;		
+		}
+		
 		thisInput = -1;
 		
 		if (left) {
@@ -42,7 +53,6 @@ if (countdown <= 0) {
 	
 	if (chaChaScore == 6) {
 		show_debug_message("SUCCESSFUL CHA CHA!");
-		//oPlayer.sprite_index = oPlayer.spriteKickL;  // UNIVERSALISE THIS
 		
 		for (i = 0; i < array_length(global.FOLLOWERS); i++) {
 			thisPerson = global.FOLLOWERS[i];
