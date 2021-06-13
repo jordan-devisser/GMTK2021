@@ -7,10 +7,20 @@ if ((place_meeting(x,y,oPlayer) || place_meeting(x,y,oFollower))
 	
 	with(doorID) {
 		
-		if (y == closedPos) {
-			y = openPos;
-		} else if (y == openPos) {
-			y = closedPos;
+		if (type == "vert") {
+			if (y == closedPos) {
+				y = openPos;
+			} else if (y == openPos) {
+				y = closedPos;
+			}
+		}
+		
+		if (type == "horiz") {
+			if (x == closedPos) {
+				x = openPos;
+			} else if (x == openPos) {
+				x = closedPos;
+			}
 		}
 		
 	}
